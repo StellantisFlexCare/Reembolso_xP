@@ -1,0 +1,121 @@
+/* Cores da marca: definidas em config.js (APP_CONFIG.colors) e aplicadas em app.js */
+:root {
+  --brand-600: #0052a3;
+  --brand-800: #003366;
+  --brand-900: #002244;
+}
+
+body {
+  background:
+    radial-gradient(circle at 100% 0%, rgba(16, 185, 129, 0.10), transparent 28rem),
+    linear-gradient(180deg, #eef5fb 0%, #f8fafc 38%, #f8fafc 100%);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+header {
+  background-image: linear-gradient(118deg, var(--brand-900) 0%, var(--brand-800) 62%, var(--brand-600) 100%) !important;
+}
+
+main > section,
+main > div {
+  box-shadow: 0 10px 30px rgba(15, 40, 65, 0.055);
+}
+
+/* Campos (substituem as classes Tailwind repetidas da V1.1) */
+.field-select {
+  width: 100%;
+  appearance: none;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  color: #1e293b;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border-radius: 0.75rem;
+  padding: 0.625rem 0.875rem;
+}
+
+.field-select:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.select-chevron {
+  pointer-events: none;
+  position: absolute;
+  inset: 0 0 0 auto;
+  display: flex;
+  align-items: center;
+  padding: 0 0.75rem;
+  color: #94a3b8;
+}
+
+.field-input {
+  width: 100%;
+  background-color: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.5rem;
+  padding: 0.625rem 0.75rem;
+  font-size: 0.875rem;
+}
+
+select,
+input {
+  transition: border-color 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+}
+
+select:hover,
+input:hover {
+  background-color: #ffffff;
+  border-color: #93c5fd;
+}
+
+select:focus,
+input:focus {
+  outline: none;
+  background-color: #ffffff !important;
+  border-color: var(--brand-800);
+  box-shadow: 0 0 0 4px rgba(0, 82, 163, 0.10) !important;
+}
+
+#addVehicleBtn,
+.btn-brand-blue {
+  background-image: linear-gradient(115deg, var(--brand-800), var(--brand-600));
+  box-shadow: 0 8px 18px rgba(0, 51, 102, 0.20);
+}
+
+#addVehicleBtn:hover,
+.btn-brand-blue:hover {
+  background-image: linear-gradient(115deg, var(--brand-900), var(--brand-800));
+  transform: translateY(-1px);
+}
+
+aside {
+  background-color: rgba(255, 255, 255, 0.96) !important;
+  box-shadow: 0 -10px 28px rgba(15, 23, 42, 0.10) !important;
+}
+
+#grandTotalDisplay {
+  letter-spacing: -0.04em;
+}
+
+#summaryInstallment {
+  color: #047857;
+  background-color: #ecfdf5;
+  border-color: #a7f3d0;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+#emptyState {
+  background: linear-gradient(145deg, #f8fafc, #eff6ff);
+}
+
+@media (max-width: 420px) {
+  #summaryInstallment {
+    font-size: 12px;
+    padding-left: 6px;
+    padding-right: 6px;
+  }
+}

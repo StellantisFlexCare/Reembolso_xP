@@ -1,0 +1,10 @@
+# Temporários
+_img_src/
+_shot.png
+*.tmp
+# OS
+Thumbs.db
+.DS_Store
+# Python
+__pycache__/
+*.pyc
